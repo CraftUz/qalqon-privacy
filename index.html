@@ -84,12 +84,26 @@
   <li>device information, such as model, operating system version, language and approximate country;</li>
   <li>session information, such as first open, session length and app updates.</li>
 </ul>
-<p>We use this data only in aggregated form and do not use it to identify you personally. The Game currently shows no ads from any ad network; if we add ads in the future, we will update this policy before they appear. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+<p>We use this data only in aggregated form and do not use it to identify you personally. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
-<h3>6.2 Google Play Billing (in-app purchases)</h3>
+<h3>6.2 Firebase Crashlytics (crash reports)</h3>
+<p>If the Game crashes or hits a serious error, <strong>Firebase Crashlytics</strong> sends a crash report so that we can find and fix the problem. A report may contain the technical details of the error (stack trace), the device model, operating system version, free memory and disk space, the app version, the time of the crash, a random installation identifier, and short notes the Game adds, such as the game mode, map and graphics quality level. Crash reports do not contain your name or contact details. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+<h3>6.3 Google AdMob (rewarded ads)</h3>
+<p>The Game shows ads only when you choose to: you can press a button such as "REKLAMA KO'RISH" to watch a short video ad and receive an in-game reward (for example a chest or a campaign ticket). The Game does not show ads on its own during play. These ads are served by <strong>Google AdMob</strong> (Google Mobile Ads SDK), which may collect:</p>
+<ul>
+  <li>the Android Advertising ID and an app instance identifier;</li>
+  <li>your IP address and approximate location derived from it;</li>
+  <li>device information, such as model, operating system, language and screen size;</li>
+  <li>ad interactions, such as which ads were shown, watched to the end or tapped;</li>
+  <li>diagnostic and performance information about ad loading.</li>
+</ul>
+<p>Google uses this information to show ads, measure them, prevent fraud and, where allowed, personalize ads. If you are in the European Economic Area, the United Kingdom or Switzerland, the Game first shows Google's consent form, where you can choose whether ads may be personalized. You can change this choice at any time in the Game: Settings &gt; "Reklama roziligi". Everywhere, you can limit ad personalization in your device's Google ad settings. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads">How Google uses information in advertising</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+<h3>6.4 Google Play Billing (in-app purchases)</h3>
 <p>The Game offers optional in-app purchases, such as coin and diamond packs and character agents. Purchases go through Google Play using the Unity In-App Purchasing library. All payments are processed by Google Play. We never receive or store your card number, bank details or other payment information. We only receive purchase confirmation details from Google Play, such as the product purchased, order ID and purchase token. These are used to deliver and restore your purchase and to check that it is genuine. See the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
 
-<h3>6.3 Unity</h3>
+<h3>6.5 Unity</h3>
 <p>The Game is built with the Unity engine by Unity Technologies, which may process limited technical information (such as device model, operating system version and crash data) as described in the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
 
 <div class="table-wrap">
@@ -97,6 +111,8 @@
   <thead><tr><th>Service</th><th>Purpose</th><th>Data that may be collected</th></tr></thead>
   <tbody>
     <tr><td>Google Analytics for Firebase</td><td>Game statistics and improvement</td><td>App instance ID, Advertising ID, in-game events, device info, approximate country</td></tr>
+    <tr><td>Firebase Crashlytics</td><td>Crash reports, fixing errors</td><td>Error details, device and app info, installation ID, game mode and map at the time of the crash</td></tr>
+    <tr><td>Google AdMob</td><td>Rewarded ads you choose to watch</td><td>Advertising ID, IP address, device info, ad interactions</td></tr>
     <tr><td>Google Play Games Services</td><td>Sign-in and cloud save (Saved Games)</td><td>Play Games player ID and display name, saved game progress</td></tr>
     <tr><td>Firebase Authentication</td><td>Anonymous ID, protection against cheating</td><td>Random user ID, IP address, sign-in time, device info</td></tr>
     <tr><td>Cloud Firestore</td><td>Server copy of the in-game economy</td><td>Coins, rewards and purchases linked to the anonymous ID</td></tr>
@@ -109,18 +125,18 @@
 <h2>7. Device permissions</h2>
 <p>The Game uses only the permissions needed for the features above:</p>
 <ul>
-  <li>internet and network state (statistics, Play Games sign-in and cloud save, purchases);</li>
+  <li>internet and network state (statistics, crash reports, ads, Play Games sign-in and cloud save, purchases);</li>
   <li>Wi-Fi state and local network multicast (finding games on the same Wi-Fi network);</li>
-  <li>the Advertising ID permission (included by Google Analytics for Firebase);</li>
+  <li>the Advertising ID permission (included by Google Analytics for Firebase and Google AdMob);</li>
   <li>the billing permission (Google Play purchases).</li>
 </ul>
 <p>The Game does not request access to your camera, microphone, contacts, files or location.</p>
 
 <h2>8. Legal basis</h2>
-<p>Where the GDPR or UK GDPR applies, analytics and protection against cheating are based on our legitimate interest in providing, securing and improving the Game. Purchase processing is based on performing the purchase you requested. For players in Uzbekistan, we process the limited data described above in line with the Law of the Republic of Uzbekistan "On Personal Data". This data does not include your name or contact details.</p>
+<p>Where the GDPR or UK GDPR applies, analytics, crash reports and protection against cheating are based on our legitimate interest in providing, securing and improving the Game. Personalized ads are shown only with your consent, given in Google's consent form; without it, Google AdMob shows non-personalized ads. Purchase processing is based on performing the purchase you requested. For players in Uzbekistan, we process the limited data described above in line with the Law of the Republic of Uzbekistan "On Personal Data". This data does not include your name or contact details.</p>
 
 <h2>9. Data retention</h2>
-<p>Game progress stays on your device until you delete it. The cloud save copy stays in your Google Play Games account until you delete it there. Data collected by Google Analytics for Firebase is kept according to the data retention settings of our Firebase project and Google's policies. The anonymous ID and the server data linked to it are kept as long as needed to provide the Game, or until you ask us to delete them.</p>
+<p>Game progress stays on your device until you delete it. The cloud save copy stays in your Google Play Games account until you delete it there. Data collected by Google Analytics for Firebase is kept according to the data retention settings of our Firebase project and Google's policies. Crash reports are kept by Firebase Crashlytics for 90 days. Data collected by Google AdMob is kept by Google under its own policies. The anonymous ID and the server data linked to it are kept as long as needed to provide the Game, or until you ask us to delete them.</p>
 
 <h2>10. Children's privacy</h2>
 <p>The Game contains shooting action and is intended for players aged 16 and older. It is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe that your child under 13 has provided personal information through the Game, please contact us at <a href="mailto:shaxzodmahamadjonov@gmail.com">shaxzodmahamadjonov@gmail.com</a> and we will help delete it.</p>
@@ -128,6 +144,7 @@
 <h2>11. Your choices and rights</h2>
 <ul>
   <li><strong>Advertising ID:</strong> on Android go to Settings &gt; Google &gt; Ads (or Settings &gt; Privacy &gt; Ads) to reset or delete your Advertising ID.</li>
+  <li><strong>Ads:</strong> ads appear only when you choose to watch one for a reward. In the European Economic Area, the UK and Switzerland you can change your ad consent in the Game under Settings &gt; "Reklama roziligi".</li>
   <li><strong>Delete game data:</strong> uninstall the Game or clear its app data in Android settings. This does not delete the cloud save copy.</li>
   <li><strong>Delete the cloud save:</strong> open the Google Play Games app (or your Google Account's Play Games settings), find Qalqon and delete its game data, or delete your Play Games profile.</li>
   <li><strong>Access or deletion requests:</strong> depending on where you live, you may have the right to access, correct or delete personal data, or to object to processing. Because the Game has no named accounts, we cannot link data to you by name. Email us and we will do our best to help, including with the data in our Firebase project.</li>
